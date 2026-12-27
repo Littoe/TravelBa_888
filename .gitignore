@@ -1,0 +1,12 @@
+# 高德密钥, 切勿提交
+demo/js/config.local.js
+.env
+
+# 抓取的原始数据, 可用 scripts/ 重新生成
+data_raw/
+
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
